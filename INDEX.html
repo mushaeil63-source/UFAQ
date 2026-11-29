@@ -1,0 +1,110 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>أُفُق السعودية | Saudi Horizon AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="bar">
+            <div class="logo"> <span class="ar">أُفُق السعودية</span><span class="en">Saudi Horizon AI</span></div>
+            <input id="q" type="search" placeholder="بحث / Search…" aria-label="search">
+            <button class="btn o" id="lg">EN</button>
+            <button class="btn o" id="th">🌙</button>
+        </div>
+        <nav id="nav"></nav>
+    </header>
+    <main id="main">
+        <section id="home">
+            <div class="hero">
+                <div>
+                    <h1><span class="ar">الذكاء الاصطناعي ومستقبل المملكة 2030</span><span class="en">AI and the Future of Saudi Arabia 2030</span></h1>
+                    <p><span class="ar">منصة تعليمية تجمع المعرفة والتطبيقات والوظائف والأخلاقيات في مكان واحد، مع اختبار تفاعلي وملخص قابل للتحميل.</span><span class="en">An educational platform covering knowledge, applications, careers and ethics, with an interactive quiz and a downloadable summary.</span></p>
+                    <a class="btn" style="text-decoration:none;display:inline-block" href="#ai"><span class="ar">ابدأ الرحلة</span><span class="en">Start exploring</span></a>
+                    <a class="btn o" style="text-decoration:none;display:inline-block" href="#quiz"><span class="ar">تحدي أُفُق</span><span class="en">Horizon Challenge</span></a>
+                </div>
+                <svg viewBox="0 0 400 280" role="img" aria-label="AI network over the horizon">
+                    <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9a227" stop-opacity=".05" /><stop offset="1" stop-color="#c9a227" stop-opacity=".45" /></linearGradient></defs>
+                    <rect width="400" height="280" rx="18" fill="url(#sky)" />
+                    <circle cx="200" cy="190" r="60" fill="#c9a227" opacity=".85" />
+                    <rect y="190" width="400" height="90" fill="#006c35" />
+                    <g stroke="#006c35" stroke-width="1.6" opacity=".7"><path d="M60 50L140 90M60 50L120 130M140 90L220 60M140 90L220 120M120 130L220 120M220 60L320 80M220 120L320 80M220 120L330 140M320 80L330 140" /></g>
+                    <g fill="#006c35" stroke="#fff" stroke-width="2"><circle cx="60" cy="50" r="9" /><circle cx="140" cy="90" r="9" /><circle cx="120" cy="130" r="9" /><circle cx="220" cy="60" r="9" /><circle cx="220" cy="120" r="9" /><circle cx="320" cy="80" r="9" /><circle cx="330" cy="140" r="9" /></g>
+                    <path d="M0 215h400" stroke="#c9a227" stroke-width="3" />
+                </svg>
+            </div>
+        </section>
+        <div id="dyn"></div>
+        <section id="sim">
+            <h2><span class="ar">كيف يتعلم النموذج؟</span><span class="en">How a Model Learns</span></h2>
+            <p class="sub"><span class="ar">زِد بيانات التدريب وشاهد الخط الأحمر (ما تعلمه النموذج) يقترب من الحد الحقيقي (المتقطع).</span><span class="en">Add training data and watch the red line (what the model learned) approach the true boundary (dashed).</span></p>
+            <div class="qbox">
+                <svg id="ss" viewBox="0 0 300 200" style="width:100%;max-width:520px;background:var(--bg);border-radius:12px;display:block;margin:auto"></svg>
+                <p><span class="ar">عدد الأمثلة:</span><span class="en">Examples:</span> <b id="sn">5</b></p>
+                <input type="range" id="sr" min="0" max="100" value="5" style="width:100%">
+                <div class="prog"><div id="sb"></div></div>
+                <p><span class="ar">الدقة:</span><span class="en">Accuracy:</span> <b id="sacc"></b> – <span id="st"></span></p>
+                <button class="btn" id="sgo"><span class="ar">▶ تدريب تلقائي</span><span class="en">▶ Auto-train</span></button>
+                <p class="sub"><span class="ar">مثال مبسّط للتوضيح، وليس تدريبًا حقيقيًا.</span><span class="en">A simplified illustration, not real training.</span></p>
+            </div>
+        </section>
+        <section id="map">
+            <h2><span class="ar">خريطة المملكة</span><span class="en">Map of the Kingdom</span></h2>
+            <p class="sub"><span class="ar">اضغط على نقطة لمعرفة دور المدينة في المستقبل الرقمي.</span><span class="en">Tap a point to see the city’s role in the digital future.</span></p>
+            <div class="hero" style="margin-top:0">
+                <svg viewBox="0 0 400 305" style="direction:ltr" role="img" aria-label="Map of Saudi Arabia">
+                    <polygon points="7,53 47,13 89,0 81,23 142,57 193,59 250,70 265,79 284,98 297,113 308,140 323,149 340,176 391,180 399,212 331,250 274,268 217,284 170,280 155,299 157,278 132,240 104,212 89,202 76,164 66,153 44,108 13,79" fill="var(--g)" fill-opacity=".25" stroke="var(--g)" stroke-width="2" stroke-linejoin="round" />
+                    <g id="pts"></g>
+                </svg>
+                <div class="card" id="mi"></div>
+            </div>
+        </section>
+        <section id="quiz">
+            <h2><span class="ar">تحدي أُفُق</span><span class="en">Horizon Challenge</span></h2>
+            <p class="sub"><span class="ar">اختبر معلوماتك: تصحيح فوري ونتيجة نهائية.</span><span class="en">Test yourself: instant feedback and a final score.</span></p>
+            <div class="qbox" id="qb"></div>
+        </section>
+        <section id="favs">
+            <h2><span class="ar">المفضلة</span><span class="en">Favorites</span></h2>
+            <p class="sub"><span class="ar">اضغط ☆ على أي بطاقة لحفظها هنا.</span><span class="en">Tap ☆ on any card to save it here.</span></p>
+            <div class="grid" id="fg"></div>
+        </section>
+        <section id="summary">
+            <h2><span class="ar">الملخص التعليمي</span><span class="en">Study Summary</span></h2>
+            <div class="btns"><button class="btn" id="cp"><span class="ar">نسخ</span><span class="en">Copy</span></button> <button class="btn o" id="pd"><span class="ar">طباعة / حفظ PDF</span><span class="en">Print / Save PDF</span></button></div>
+            <pre id="sm"></pre>
+        </section>
+        <section id="feedback">
+            <h2><span class="ar">شاركنا رأيك</span><span class="en">Share Your Feedback</span></h2>
+            <form id="fm">
+                <input id="fn" required placeholder="الاسم / Name">
+                <select id="fr"><option>⭐⭐⭐⭐⭐</option><option>⭐⭐⭐⭐</option><option>⭐⭐⭐</option><option>⭐⭐</option><option>⭐</option></select>
+                <textarea id="ft" rows="4" required placeholder="ملاحظاتك / Your feedback"></textarea>
+                <button class="btn"><span class="ar">إرسال</span><span class="en">Send</span></button>
+                <p id="fo" class="sub"></p>
+            </form>
+        </section>
+        <section id="refs">
+            <h2><span class="ar">المصادر والمراجع</span><span class="en">Sources</span></h2>
+            <div class="grid">
+                <article class="card"><h3>SDAIA</h3><p><a href="https://sdaia.gov.sa" target="_blank" rel="noopener">sdaia.gov.sa</a></p></article>
+                <article class="card"><h3>Vision 2030</h3><p><a href="https://www.vision2030.gov.sa" target="_blank" rel="noopener">vision2030.gov.sa</a></p></article>
+                <article class="card"><h3>UNESCO – AI Ethics</h3><p><a href="https://www.unesco.org/en/artificial-intelligence" target="_blank" rel="noopener">unesco.org</a></p></article>
+                <article class="card"><h3>OECD.AI</h3><p><a href="https://oecd.ai" target="_blank" rel="noopener">oecd.ai</a></p></article>
+            </div>
+        </section>
+    </main>
+    <button id="up" aria-label="top" hidden>▲</button>
+    <button id="ab" aria-label="assistant">💬</button>
+    <div id="ap" hidden>
+        <div class="ah"><b><span class="ar">مساعد أُفُق</span><span class="en">Horizon Assistant</span></b><button id="ax">✕</button></div>
+        <div id="am"></div><div id="ac"></div>
+        <form id="af"><input id="ai" placeholder="اسأل / Ask…" autocomplete="off"><button class="btn">➤</button></form>
+    </div>
+    <div id="cert"></div>
+    <footer><span class="ar"> أُفُق السعودية – مشروع تعليمي</span><span class="en">© Saudi Horizon AI – Educational project</span></footer>
+    <script src="script.js"><</script>
+</body>
+</html>
